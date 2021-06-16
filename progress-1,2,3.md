@@ -20,3 +20,5 @@ menghubungkan dengan database API, disini saya menggunakan fake API dengan (JSON
 membuat tampilan produk
 
 > untuk melihat hasil aplikasi yang telah dibuat, harus mengaktifkan bagian API dengan JSON Placeholder dari server(saya)
+
+gambar : ![image](https://user-images.githubusercontent.com/76701913/122219029-3bb6e880-ced9-11eb-85df-f1b1e55482f1.png)
