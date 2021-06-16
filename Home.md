@@ -6,11 +6,10 @@ LFP aplikasi kasir:
 roadmap pengerjaan aplikasi:
 1. setting design layout
 2. integrasi dengan API(fake API)
-2. menampilkan produk
-3. menampilkan category
-4. menampilkan hasil keranjang
-5. setting/membuat salah satu CRUD
-6. fixed problem
-7. fixed application
+3. menampilkan produk
+4. menampilkan category
+5. menampilkan hasil keranjang
+6. setting/membuat salah satu CRUD
+7. fixed problem & application
 
 > roadmap bisa berubah
