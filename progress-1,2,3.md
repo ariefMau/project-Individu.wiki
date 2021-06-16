@@ -1,0 +1,22 @@
+# Pekan 1 : 
+### Membuat tampilan design layout
+
+pada bagian paling atas diberi navbar.
+
+dan di dalam layout tersebut dibagi menjadi 3 bagian yaitu :
+
+* bagian categories dengan grid layout : md=2
+
+* bagian produk dengan grid layout : md=4
+
+* bagian hasil dengan grid layout : md=3
+
+# pekan 2 :
+
+menghubungkan dengan database API, disini saya menggunakan fake API dengan (JSON Placeholder).
+
+# pekan 3 :
+
+membuat tampilan produk
+
+> untuk melihat hasil aplikasi yang telah dibuat, harus mengaktifkan bagian API dengan JSON Placeholder dari server(saya)
