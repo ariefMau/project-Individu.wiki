@@ -26,3 +26,5 @@ gambar : ![image](https://user-images.githubusercontent.com/76701913/122219029-3
 # pekan 4 :
 
 membuat tampilan category dan mengkategorikan jenis produk terhadap category produk. 
+
+gambar : ![image](https://user-images.githubusercontent.com/76701913/127469147-29921a23-a230-4a16-9bc3-9ab5ba68d72a.png)
